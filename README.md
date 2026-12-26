@@ -36,9 +36,10 @@ engineer = {
 
 A production-oriented emergency dispatch platform spanning a Go backend, PostgreSQL 18, three Flutter apps (`user`, `driver`, `admin`), and two React 19 portals (`hospital`, `ops`).
 
-**Live Portals & Codebases:**
+**Live Apps, Portals & Codebases:**
+- **Google Play Store:** [Ambigo User App](https://play.google.com/store/apps/details?id=in.ambigo.user) · [Ambigo Driver App](https://play.google.com/store/apps/details?id=in.ambigo.driver) · [Ambigo Admin App](https://play.google.com/store/apps/details?id=in.ambigo.admin)
 - **Web Portals:** [Hospital Portal (`hospital.ambigo.in`)](https://hospital.ambigo.in) · [Ops Console (`ops.ambigo.in`)](https://ops.ambigo.in) · [Ops Console Repo](https://github.com/Kaipapurandeswarreddy/ops-console) · [Ambigo Web](https://github.com/Kaipapurandeswarreddy/ambigo)
-- **Backend & Mobile Apps:** [Go Backend](https://github.com/Kaipapurandeswarreddy/go-backend) · [User App (Flutter)](https://github.com/Kaipapurandeswarreddy/user-app) · [Driver App (Flutter)](https://github.com/Kaipapurandeswarreddy/driver-app) · [Admin App (Flutter)](https://github.com/Kaipapurandeswarreddy/admin-app)
+- **Backend & Mobile Repos:** [Go Backend](https://github.com/Kaipapurandeswarreddy/go-backend) · [User App](https://github.com/Kaipapurandeswarreddy/user-app) · [Driver App](https://github.com/Kaipapurandeswarreddy/driver-app) · [Admin App](https://github.com/Kaipapurandeswarreddy/admin-app)
 
 | Layer | Engineering Responsibility |
 | :--- | :--- |

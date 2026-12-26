@@ -32,7 +32,7 @@ engineer = {
 
 ---
 
-### Flagship Project — Ambigo (Emergency Ambulance Dispatch Platform)
+### Flagship Project — Ambigo (Emergency Ambulance Dispatch Platform) &nbsp;|&nbsp; [Read the Deep Dive on Dev.to →](https://dev.to/kaipa_purandeswar_reddy/engineering-an-emergency-dispatch-backend-atomic-cas-histogram-lies-and-finding-the-breaking-28eg)
 
 A production-oriented emergency dispatch platform spanning a Go backend, PostgreSQL 18, three Flutter apps (`user`, `driver`, `admin`), and two React 19 portals (`hospital`, `ops`).
 

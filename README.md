@@ -89,7 +89,7 @@ Active contributor to **InVesalius**, an open-source 3D medical imaging reconstr
 | [**#1231**](https://github.com/invesalius/invesalius3/pull/1231) · [**#1211**](https://github.com/invesalius/invesalius3/pull/1211) · [**#1207**](https://github.com/invesalius/invesalius3/pull/1207) | Merged | UI/overlay fix, surface color `KeyError -1` fix, and `MarkerVisualizer` cleanup |
 | [**#1172**](https://github.com/invesalius/invesalius3/pull/1172) · [**#1171**](https://github.com/invesalius/invesalius3/pull/1171) · [**#1139**](https://github.com/invesalius/invesalius3/pull/1139) | Merged | Windows window-minimization bug, empty surface `UnboundLocalError`, offline CI DICOM test skip |
 
-[View all PRs by `Kaipapurandeswarreddy` →](https://github.com/invesalius/invesalius3/pulls?q=is%3Apr+author%3AKaipapurandeswarreddy) · [GSoC 2026 Proposal (`Gsoc_idea`) →](https://github.com/Kaipapurandeswarreddy/Gsoc_idea)
+[View all PRs by `Kaipapurandeswarreddy` →](https://github.com/invesalius/invesalius3/pulls?q=is%3Apr+author%3AKaipapurandeswarreddy) · [GSoC 2026 Proposal (`Gsoc_idea`) →](https://github.com/Kaipapurandeswarreddy/Gsoc_idea) · [Engineering Deep Dive (Dev.to) →](https://dev.to/kaipa_purandeswar_reddy/porting-3d-medical-volume-textures-to-rust-inside-a-legacy-pythonvtk-app-3e32)
 
 ---
 
@@ -168,6 +168,9 @@ Active contributor to **InVesalius**, an open-source 3D medical imaging reconstr
   </a>
   <a href="https://www.kaggle.com/datasets/purandeswarreddy/qwen2-5-clinical-finetuned">
     <img src="https://img.shields.io/badge/Kaggle-Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="https://dev.to/kaipa_purandeswar_reddy">
+    <img src="https://img.shields.io/badge/Dev.to-Blog-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
   </a>
 </div>
 

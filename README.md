@@ -36,6 +36,10 @@ engineer = {
 
 A production-oriented emergency dispatch platform spanning a Go backend, PostgreSQL 18, three Flutter apps (`user`, `driver`, `admin`), and two React 19 portals (`hospital`, `ops`).
 
+**Live Portals & Codebases:**
+- **Web Portals:** [Hospital Portal (`hospital.ambigo.in`)](https://hospital.ambigo.in) · [Ops Console (`ops.ambigo.in`)](https://ops.ambigo.in) · [Ops Console Repo](https://github.com/Kaipapurandeswarreddy/ops-console) · [Ambigo Web](https://github.com/Kaipapurandeswarreddy/ambigo)
+- **Backend & Mobile Apps:** [Go Backend](https://github.com/Kaipapurandeswarreddy/go-backend) · [User App (Flutter)](https://github.com/Kaipapurandeswarreddy/user-app) · [Driver App (Flutter)](https://github.com/Kaipapurandeswarreddy/driver-app) · [Admin App (Flutter)](https://github.com/Kaipapurandeswarreddy/admin-app)
+
 | Layer | Engineering Responsibility |
 | :--- | :--- |
 | **Go Backend & Dispatch** | Uber H3 (Res-9) spatial matching, atomic CAS driver assignment (`WHERE status = 'SEARCHING'`), async 10-worker EventBus |

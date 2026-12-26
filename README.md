@@ -26,7 +26,7 @@ engineer = {
         "ai_ml":    ["PyTorch", "MONAI", "Hugging Face", "QLoRA", "tsfresh", "Gemini API"],
     },
 
-    "open_to": "Backend, Full-Stack & Applied AI Roles / Internships (2027 Grad)",
+    "open_to": "Remote Backend / Platform / AI Systems Roles & 6-Month Internships (Available Jan 2027)",
 }
 ```
 
@@ -118,7 +118,7 @@ Active contributor to **InVesalius**, an open-source 3D medical imaging reconstr
 
 ### 🔭 Now
 
-- Final-semester B.Tech CSE (Data Science) student looking for **Backend, Full-Stack, or Applied AI** roles & internships (2027 grad)
+- Seeking **Remote Backend / Platform / AI Systems roles & 6-month internships** (available **Jan 2027**)
 - Hardening **Ambigo** toward isolated managed-DB load benchmarks, staging parity, and horizontal Redis scale-out
 - Following up on open **InVesalius 3** Rust texture-export PR [`#1291`](https://github.com/invesalius/invesalius3/pull/1291)
 

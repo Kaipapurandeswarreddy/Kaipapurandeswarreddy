@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3287.6348035714277 1321.5" width="3287.6348035714277" height="1321.5" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Clients" data-label="Client Applications (5 In-Scope Apps &amp; Portals)">
+  <rect x="1148.6225035714278" y="40" width="1644.5719999999997" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1148.6225035714278" y="40" width="1644.5719999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1160.6225035714278" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Client Applications (5 In-Scope Apps &amp; Portals)</text>
+</g>
+<g class="subgraph" data-id="Edge" data-label="ambigo-backend Edge &amp; Transport Layer (Go)">
+  <rect x="1289.9836369047612" y="277.20000000000005" width="1600.5569999999998" height="229.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1289.9836369047612" y="277.20000000000005" width="1600.5569999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1301.9836369047612" y="291.20000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">ambigo-backend Edge &amp; Transport Layer (Go)</text>
+</g>
+<g class="subgraph" data-id="Core" data-label="Domain Services &amp; Workers (ambigo-backend/internal)">
+  <rect x="796.9068035714283" y="647.3" width="2284.4649999999992" height="395" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="796.9068035714283" y="647.3" width="2284.4649999999992" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="808.9068035714283" y="661.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Domain Services &amp; Workers (ambigo-backend/internal)</text>
+</g>
+<g class="subgraph" data-id="DataExt" data-label="Persistence, Media &amp; External Cloud Services">
+  <rect x="40" y="1170.6" width="2628.0259999999994" height="110.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="1170.6" width="2628.0259999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="1184.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Persistence, Media &amp; External Cloud Services</text>
+</g>
+<polyline class="edge" data-from="UAPP" data-to="MW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTPS REST + WSS Centrifuge" points="1594.5550035714277,120.9 1594.5550035714277,190.9 1631.8945035714278,190.9 1631.8945035714278,247.20000000000002 1822.434670238094,247.20000000000002 1822.434670238094,321.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DAPP" data-to="MW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTPS REST + FG Isolate Centrifuge" points="1851.9780035714277,120.9 1851.9780035714275,259.20000000000005 1921.063336904761,259.20000000000005 1921.063336904761,321.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AAPP" data-to="MW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTPS REST + WSS Centrifuge" points="1317.495503571428,120.9 1317.495503571428,190.9 1407.9927535714278,190.9 1407.9927535714278,259.20000000000005 1723.8060035714275,259.20000000000005 1723.8060035714275,321.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="OPORTAL" data-to="MW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTPS REST + WSS Centrifuge" points="2612.8360035714277,120.9 2612.8360035714277,190.9 2400.1210035714275,190.9 2400.1210035714275,235.20000000000002 2118.3206702380944,235.20000000000002 2118.320670238094,321.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HPORTAL" data-to="MW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="HTTPS REST + Raw WS /ws" points="2216.846003571428,120.9 2216.8460035714274,178.9 2121.1640035714277,178.9 2121.1640035714277,223.20000000000002 2019.6920035714274,223.20000000000002 2019.6920035714274,321.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="AUTH" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1397.9811369047611,443.00000000000006 1397.9811369047611,617.3000000000001 1002.262428571428,617.3000000000001 1002.262428571428,629.3000000000001 1020.2433035714282,629.3000000000001 1020.243303571428,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="DISP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1627.9748869047612,443.00000000000006 1627.9748869047612,455.00000000000006 2198.1429702380947,455.00000000000006 2198.1429702380947,617.3000000000001 2366.2615535714276,617.3000000000001 2366.2615535714276,617.3000000000001 2732.1370535714277,617.3000000000001 2732.1370535714277,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="RIDE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1581.976136904761,443.00000000000006 1581.976136904761,479.00000000000006 2188.1429702380947,479.00000000000006 2188.1429702380947,629.3000000000001 2267.1559285714275,629.3000000000001 2267.1559285714275,629.3000000000001 2388.6863035714277,629.3000000000001 2388.6863035714277,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="PAY" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1443.979886904761,443.00000000000006 1443.979886904761,629.3000000000001 1389.1612619047612,629.3000000000001 1389.1612619047612,629.3000000000001 1407.1421369047614,629.3000000000001 1407.1421369047612,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="SAFE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1489.978636904761,443.00000000000006 1489.978636904761,617.3000000000001 1592.4418452380946,617.3000000000001 1592.4418452380946,629.3000000000001 1720.266803571428,629.3000000000001 1720.2668035714278,953.4 1756.3243321428563,953.4 1756.3243321428563,989.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="CALL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1535.9773869047613,443.00000000000006 1535.9773869047613,605.3000000000001 1674.0720952380946,605.3000000000001 1674.0720952380946,617.3000000000001 1837.5285535714281,617.3000000000001 1837.5285535714277,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CENT" data-to="DISP" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="RPC: location_update, heartbeat, ride_decline" points="2306.4873035714277,443.00000000000006 2306.4873035714277,561.0000000000001 2488.7615535714276,561.0000000000001 2488.7615535714276,605.3000000000001 2843.215303571428,605.3000000000001 2843.2153035714273,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CENT" data-to="CALL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="RPC: call_ringing, call_decline, call_end" points="2178.1429702380947,443.00000000000006 2178.1429702380947,561.0000000000001 2062.290303571428,561.0000000000001 2062.290303571428,629.3000000000001 2050.0520535714277,629.3000000000001 2050.0520535714277,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LEGWS" data-to="DISP" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="LOCATION_UPDATE, WATCH_RIDE, RIDE_DECLINED" points="2668.686136904761,443.00000000000006 2668.686136904761,549.0000000000001 2798.808970238095,549.0000000000001 2798.808970238095,593.3000000000001 2954.2935535714278,593.3000000000001 2954.2935535714278,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WH" data-to="PAY" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1861.886136904761,443 1861.886136904761,567.15 1482.923303571428,567.15 1482.923303571428,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WH" data-to="CALL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1861.886136904761,443 1861.886136904761,567.15 1943.790303571428,567.15 1943.790303571428,691.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AUTH" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1020.2433035714283,728.1999999999999 1020.2433035714283,782.1999999999999 1416.1301666666661,782.1999999999999 1416.1301666666661,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AUTH" data-to="PUSH" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1020.2433035714283,728.1999999999999 1020.2433035714283,782.1999999999999 1130.5013333333332,782.1999999999999 1130.5013333333332,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DISP" data-to="H3MEM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2843.215303571428,728.1999999999999 2843.215303571428,738.9999999999999 2506.933499999999,738.9999999999999 2506.933499999999,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DISP" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2843.215303571428,728.1999999999999 2843.215303571428,738.9999999999999 1617.4908333333328,738.9999999999999 1617.4908333333328,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DISP" data-to="GMAPS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2843.215303571428,728.1999999999999 2843.215303571428,738.9999999999999 2238.1006666666663,738.9999999999999 2238.1006666666663,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RIDE" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2388.686303571428,728.1999999999999 2388.686303571428,749.8 1567.1506666666662,749.8 1567.1506666666662,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RIDE" data-to="GCS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2388.686303571428,728.1999999999999 2388.686303571428,749.8 1857.2254999999996,749.8 1857.2254999999996,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RIDE" data-to="GMAPS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2388.686303571428,728.1999999999999 2388.686303571428,749.8 2142.3603333333326,749.8 2142.3603333333326,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PAY" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1482.923303571428,728.1999999999999 1482.923303571428,771.4 1466.4703333333327,771.4 1466.4703333333327,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PAY" data-to="PGW" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1482.923303571428,728.1999999999999 1482.923303571428,771.4 893.0374999999997,771.4 893.0374999999997,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SAFE" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1867.0320821428563,1026.3 1867.0320821428563,1080.6 1702.7084696428565,1080.6 1702.7084696428565,1080.6 1538.3848571428564,1080.6 1538.3848571428566,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CALL" data-to="PG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1943.790303571428,728.1999999999999 1943.790303571428,760.5999999999999 1516.8104999999996,760.5999999999999 1516.8104999999996,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CALL" data-to="LK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1943.790303571428,728.1999999999999 1943.790303571428,760.5999999999999 613.7549999999998,760.5999999999999 613.7549999999998,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CALL" data-to="PUSH" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1943.790303571428,728.1999999999999 1943.790303571428,760.5999999999999 1234.1456666666663,760.5999999999999 1234.1456666666663,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BUS" data-to="CENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="CentrifugeNotifier" points="2068.802074999999,873.0999999999999 2068.802074999999,897.0999999999999 2989.5092035714274,897.0999999999999 2989.5092035714274,1072.3 3187.8238035714276,1072.3 3187.8238035714276,247.2 2306.487303571427,247.2 2306.487303571427,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BUS" data-to="LEGWS" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="WSNotifier" points="2123.8067892857134,873.0999999999999 2123.8067892857134,885.0999999999999 3002.5092035714274,885.0999999999999 3002.5092035714274,1060.3 3100.3718035714273,1060.3 3100.3718035714273,259.2 2737.3043035714277,259.2 2737.304303571427,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BUS" data-to="PUSH" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="fcmNotifier" points="1903.7879321428563,873.0999999999999 1903.7879321428563,897.0999999999999 994.243303571428,897.0999999999999 994.243303571428,1084.3 1105.043044642856,1084.3 1105.043044642856,1152.6 1182.3234999999993,1152.6 1182.3234999999997,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BUS" data-to="OBS" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="AnalyticsShipper + MetricsCollector" points="1848.783217857142,873.0999999999999 1848.783217857142,885.0999999999999 909.9091785714279,885.0999999999999 909.9091785714279,1084.3 557.2259851190474,1084.3 557.2259851190474,1152.6 312.1946666666663,1152.6 312.19466666666676,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REST" data-to="OBS" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="GET /metrics" points="1351.9823869047611,443.00000000000006 1351.9823869047611,605.3000000000001 442.42731845238086,605.3000000000001 442.42731845238086,1140.6 184.09733333333315,1140.6 184.09733333333338,1214.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="REST" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1921.063336904761,358.1 1921.063336904761,382.1 1489.978636904761,382.1 1489.978636904761,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="CENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1921.063336904761,358.1 1921.063336904761,382.1 2242.3151369047614,382.1 2242.3151369047614,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="LEGWS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1921.063336904761,358.1 1921.063336904761,382.1 2668.686136904761,382.1 2668.686136904761,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MW" data-to="WH" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1921.063336904761,358.1 1921.063336904761,382.1 1861.886136904761,382.1 1861.886136904761,406.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AUTH" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1020.2433035714283,728.1999999999999 1020.2433035714283,782.1999999999999 1865.2254999999996,782.1999999999999 1865.2254999999996,836.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DISP" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2843.215303571428,728.1999999999999 2843.215303571428,738.9999999999999 2114.6393369047614,738.9999999999999 2114.6393369047614,836.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RIDE" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2388.686303571428,728.1999999999999 2388.686303571428,749.8 2050.4671702380947,749.8 2050.4671702380947,836.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PAY" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1482.923303571428,728.1999999999999 1482.923303571428,771.4 1922.1228369047612,771.4 1922.1228369047612,836.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SAFE" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1867.0320821428566,989.4 1867.0320821428566,953.4 1930.941128571428,953.4 1930.941128571428,885.0999999999999 1958.7926464285708,885.0999999999999 1958.7926464285708,873.0999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CALL" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1943.790303571428,728.1999999999999 1943.790303571428,760.5999999999999 1986.295003571428,760.5999999999999 1986.295003571428,836.1999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="BUS" data-to="SAFE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="AlertRecorder" points="2013.797360714285,873.0999999999999 2013.797360714285,885.0999999999999 2011.545003571428,885.0999999999999 2011.545003571428,953.4 1977.7398321428564,953.4 1977.7398321428564,989.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="UAPP" data-to="MW" data-label="HTTPS REST + WSS Centrifuge">
+  <rect x="1548.3945035714278" y="197.9" width="166.74399999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1631.7665035714278" y="213.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS REST + WSS Centrifuge</text>
+</g>
+<g class="edge-label" data-from="DAPP" data-to="MW" data-label="HTTPS REST + FG Isolate Centrifuge">
+  <rect x="1756.4780035714277" y="197.9" width="190.50399999999996" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1851.7300035714277" y="213.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS REST + FG Isolate Centrifuge</text>
+</g>
+<g class="edge-label" data-from="AAPP" data-to="MW" data-label="HTTPS REST + WSS Centrifuge">
+  <rect x="1324.4927535714278" y="197.9" width="166.74399999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1407.8647535714279" y="213.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS REST + WSS Centrifuge</text>
+</g>
+<g class="edge-label" data-from="OPORTAL" data-to="MW" data-label="HTTPS REST + WSS Centrifuge">
+  <rect x="2316.6210035714275" y="197.9" width="166.74399999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2399.9930035714274" y="213.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS REST + WSS Centrifuge</text>
+</g>
+<g class="edge-label" data-from="HPORTAL" data-to="MW" data-label="HTTPS REST + Raw WS /ws">
+  <rect x="2046.664003571428" y="185.9" width="148.924" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2121.126003571428" y="201.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS REST + Raw WS /ws</text>
+</g>
+<g class="edge-label" data-from="CENT" data-to="DISP" data-label="RPC: location_update, heartbeat, ride_decline">
+  <rect x="2373.2615535714276" y="568" width="230.896" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2488.7095535714275" y="583.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">RPC: location_update, heartbeat, ride_decline</text>
+</g>
+<g class="edge-label" data-from="CENT" data-to="CALL" data-label="RPC: call_ringing, call_decline, call_end">
+  <rect x="1959.790303571428" y="568" width="204.76" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2062.170303571428" y="583.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">RPC: call_ringing, call_decline, call_end</text>
+</g>
+<g class="edge-label" data-from="LEGWS" data-to="DISP" data-label="LOCATION_UPDATE, WATCH_RIDE, RIDE_DECLINED">
+  <rect x="2660.308970238095" y="556" width="276.04" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2798.328970238095" y="571.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">LOCATION_UPDATE, WATCH_RIDE, RIDE_DECLINED</text>
+</g>
+<g class="edge-label" data-from="BUS" data-to="CENT" data-label="CentrifugeNotifier">
+  <rect x="3137.8238035714276" y="1035" width="99.62200000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="3187.6348035714277" y="1050.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">CentrifugeNotifier</text>
+</g>
+<g class="edge-label" data-from="BUS" data-to="LEGWS" data-label="WSNotifier">
+  <rect x="3066.8718035714273" y="568" width="66.95200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="3100.3478035714274" y="583.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">WSNotifier</text>
+</g>
+<g class="edge-label" data-from="BUS" data-to="PUSH" data-label="fcmNotifier">
+  <rect x="1071.543044642856" y="1091.3" width="66.358" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1104.7220446428562" y="1106.45" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">fcmNotifier</text>
+</g>
+<g class="edge-label" data-from="BUS" data-to="OBS" data-label="AnalyticsShipper + MetricsCollector">
+  <rect x="462.72598511904744" y="1091.3" width="188.128" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="556.7899851190474" y="1106.45" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">AnalyticsShipper + MetricsCollector</text>
+</g>
+<g class="edge-label" data-from="REST" data-to="OBS" data-label="GET /metrics">
+  <rect x="402.92731845238086" y="1059" width="78.238" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="442.0463184523809" y="1074.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">GET /metrics</text>
+</g>
+<g class="edge-label" data-from="BUS" data-to="SAFE" data-label="AlertRecorder">
+  <rect x="1968.045003571428" y="916.1" width="86.55400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2011.322003571428" y="931.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">AlertRecorder</text>
+</g>
+<g class="node" data-id="UAPP" data-label="user-app (Flutter - Patient)" data-shape="rectangle">
+  <rect x="1498.368503571428" y="84" width="192.37299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1594.555003571428" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">user-app (Flutter - Patient)</text>
+</g>
+<g class="node" data-id="DAPP" data-label="driver-app (Flutter - Driver &amp; Attendant)" data-shape="rectangle">
+  <rect x="1718.7415035714278" y="84" width="266.47299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1851.9780035714277" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">driver-app (Flutter - Driver &amp; Attendant)</text>
+</g>
+<g class="node" data-id="AAPP" data-label="admin-app (Flutter - Admin, Hospital MD &amp; Staff)" data-shape="rectangle">
+  <rect x="1164.6225035714278" y="84" width="305.7459999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1317.495503571428" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">admin-app (Flutter - Admin, Hospital MD &amp; Staff)</text>
+</g>
+<g class="node" data-id="HPORTAL" data-label="ambigo-hospital-portal (React 19 SPA - Hospital &amp; Legacy Admin)" data-shape="rectangle">
+  <rect x="2013.2145035714277" y="84" width="407.26299999999986" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2216.8460035714274" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ambigo-hospital-portal (React 19 SPA - Hospital &amp; Legacy Admin)</text>
+</g>
+<g class="node" data-id="OPORTAL" data-label="ambigo-ops-console (React 19 SPA - Ops Console)" data-shape="rectangle">
+  <rect x="2448.4775035714274" y="84" width="328.7169999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2612.836003571427" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ambigo-ops-console (React 19 SPA - Ops Console)</text>
+</g>
+<g class="node" data-id="MW" data-label="HTTP Middleware: RequestID - Metrics - OriginSecret - CORS - BodyLimit - RateLimit - X-API-Key" data-shape="rectangle">
+  <rect x="1625.177336904761" y="321.20000000000005" width="591.7720000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1921.063336904761" y="339.65000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">HTTP Middleware: RequestID - Metrics - OriginSecret - CORS - BodyLimit - RateLimit - X-API-Key</text>
+</g>
+<g class="node" data-id="REST" data-label="REST API (/api/v2/* + /api/v1/health + /api/v2/media/view)" data-shape="rectangle">
+  <rect x="1305.9836369047612" y="406.1" width="367.98999999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1489.978636904761" y="424.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">REST API (/api/v2/* + /api/v1/health + /api/v2/media/view)</text>
+</g>
+<g class="node" data-id="CENT" data-label="Embedded Centrifuge Hub (/connection/websocket + RPCs)" data-shape="rectangle">
+  <rect x="2049.798636904761" y="406.1" width="385.033" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2242.3151369047614" y="424.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Embedded Centrifuge Hub (/connection/websocket + RPCs)</text>
+</g>
+<g class="node" data-id="LEGWS" data-label="Legacy Gorilla WS (/ws + WSManager.ProcessDriverLocation)" data-shape="rectangle">
+  <rect x="2462.831636904761" y="406.1" width="411.70899999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2668.686136904761" y="424.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Legacy Gorilla WS (/ws + WSManager.ProcessDriverLocation)</text>
+</g>
+<g class="node" data-id="WH" data-label="Provider Webhooks (Razorpay, Zwitch, LiveKit)" data-shape="rectangle">
+  <rect x="1701.9736369047612" y="406.1" width="319.8249999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1861.886136904761" y="424.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Provider Webhooks (Razorpay, Zwitch, LiveKit)</text>
+</g>
+<g class="node" data-id="AUTH" data-label="auth + mailer + SMSCountry (OTP, JWT, Refresh Tokens, RBAC)" data-shape="rectangle">
+  <rect x="812.9068035714283" y="691.3" width="414.67299999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1020.2433035714283" y="709.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">auth + mailer + SMSCountry (OTP, JWT, Refresh Tokens, RBAC)</text>
+</g>
+<g class="node" data-id="DISP" data-label="dispatch + offer + location (H3 Res-9 Grid, Routes ETA, Offer Matching)" data-shape="rectangle">
+  <rect x="2621.058803571428" y="691.3" width="444.31299999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2843.215303571428" y="709.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">dispatch + offer + location (H3 Res-9 Grid, Routes ETA, Offer Matching)</text>
+</g>
+<g class="node" data-id="RIDE" data-label="ride + hospital + pricing + places (State Machine, Reroute, Fare)" data-shape="rectangle">
+  <rect x="2184.3138035714283" y="691.3" width="408.74499999999983" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2388.686303571428" y="709.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ride + hospital + pricing + places (State Machine, Reroute, Fare)</text>
+</g>
+<g class="node" data-id="PAY" data-label="payment + referral (Razorpay Settlement, Driver Wallet, Zwitch Payouts)" data-shape="rectangle">
+  <rect x="1255.579803571428" y="691.3" width="454.68699999999984" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1482.923303571428" y="709.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">payment + referral (Razorpay Settlement, Driver Wallet, Zwitch Payouts)</text>
+</g>
+<g class="node" data-id="SAFE" data-label="safety + admin + adminstats + analytics (Stopped-Vehicle 3m/5m, Audit)" data-shape="rectangle">
+  <rect x="1645.6165821428565" y="989.4" width="442.8309999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1867.0320821428563" y="1007.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">safety + admin + adminstats + analytics (Stopped-Vehicle 3m/5m, Audit)</text>
+</g>
+<g class="node" data-id="CALL" data-label="calling + notification (LiveKit Grants, APNs VoIP, 10s Ring Sweeper)" data-shape="rectangle">
+  <rect x="1731.266803571428" y="691.3" width="425.0469999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1943.790303571428" y="709.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">calling + notification (LiveKit Grants, APNs VoIP, 10s Ring Sweeper)</text>
+</g>
+<g class="node" data-id="BUS" data-label="eventbus.InMemoryBus (512-buf channels, 10-worker pools)" data-shape="rectangle">
+  <rect x="1793.778503571428" y="836.1999999999999" width="385.0329999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1986.295003571428" y="854.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">eventbus.InMemoryBus (512-buf channels, 10-worker pools)</text>
+</g>
+<g class="node" data-id="PG" data-label="PostgreSQL (pgxpool + 32 goose migrations)" data-shape="cylinder">
+  <rect x="1365.7899999999995" y="1221.6" width="302.04099999999994" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="1365.7899999999995" y1="1221.6" x2="1365.7899999999995" y2="1258.5" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="1667.8309999999994" y1="1221.6" x2="1667.8309999999994" y2="1258.5" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="1516.8104999999996" cy="1258.5" rx="151.02049999999997" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="1516.8104999999996" cy="1221.6" rx="151.02049999999997" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1516.8104999999996" y="1240.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">PostgreSQL (pgxpool + 32 goose migrations)</text>
+</g>
+<g class="node" data-id="H3MEM" data-label="In-Memory H3 Res-9 Spatial Grid (40s TTL)" data-shape="cylinder">
+  <rect x="2361.8409999999994" y="1221.6" width="290.1849999999999" height="36.900000000000006" fill="var(--_node-fill)" stroke="none" />
+  <line x1="2361.8409999999994" y1="1221.6" x2="2361.8409999999994" y2="1258.5" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <line x1="2652.0259999999994" y1="1221.6" x2="2652.0259999999994" y2="1258.5" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="2506.933499999999" cy="1258.5" rx="145.09249999999994" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <ellipse cx="2506.933499999999" cy="1221.6" rx="145.09249999999994" ry="7" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2506.933499999999" y="1240.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">In-Memory H3 Res-9 Spatial Grid (40s TTL)</text>
+</g>
+<g class="node" data-id="GCS" data-label="Google Cloud Storage (Chat Media / KYC Bucket)" data-shape="rectangle">
+  <rect x="1695.8309999999997" y="1214.6" width="322.78899999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1857.2254999999996" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Google Cloud Storage (Chat Media / KYC Bucket)</text>
+</g>
+<g class="node" data-id="LK" data-label="LiveKit SFU (WebRTC Audio/Video Rooms)" data-shape="rectangle">
+  <rect x="468.2919999999998" y="1214.6" width="290.92599999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="613.7549999999998" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LiveKit SFU (WebRTC Audio/Video Rooms)</text>
+</g>
+<g class="node" data-id="GMAPS" data-label="Google APIs (Routes, Places v1, Translate)" data-shape="rectangle">
+  <rect x="2046.6199999999994" y="1214.6" width="287.22099999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2190.230499999999" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Google APIs (Routes, Places v1, Translate)</text>
+</g>
+<g class="node" data-id="PGW" data-label="Razorpay &amp; Zwitch Gateways" data-shape="rectangle">
+  <rect x="787.2179999999997" y="1214.6" width="211.63899999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="893.0374999999997" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Razorpay &amp; Zwitch Gateways</text>
+</g>
+<g class="node" data-id="PUSH" data-label="FCM + APNs PushKit + SMSCountry + Resend" data-shape="rectangle">
+  <rect x="1026.8569999999997" y="1214.6" width="310.93299999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1182.3234999999997" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">FCM + APNs PushKit + SMSCountry + Resend</text>
+</g>
+<g class="node" data-id="OBS" data-label="Observability: Prometheus (/metrics) - Grafana Alloy - Axiom" data-shape="rectangle">
+  <rect x="56" y="1214.6" width="384.2919999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="248.14599999999996" y="1233.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Observability: Prometheus (/metrics) - Grafana Alloy - Axiom</text>
+</g>
+</svg>

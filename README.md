@@ -77,7 +77,7 @@ flowchart LR
 
 ---
 
-### 🌍 Open Source — [InVesalius 3](https://github.com/invesalius/invesalius3) (3D Medical Imaging)
+### 🌍 Open Source — [InVesalius 3](https://github.com/invesalius/invesalius3) (3D Medical Imaging) &nbsp;|&nbsp; [Read the Deep Dive on Dev.to →](https://dev.to/kaipa_purandeswar_reddy/porting-3d-medical-volume-textures-to-rust-inside-a-legacy-pythonvtk-app-3e32)
 
 Active contributor to **InVesalius**, an open-source 3D medical imaging reconstruction toolkit (`17` total PRs: **8 merged**, **3 open**, `4` issues filed).
 
